@@ -1,0 +1,8 @@
+facebook_cookies.json
+instagram_cookies.json
+recorte_ocr.png
+*.env
+temp_client_secrets.json
+youtube_token.json
+tokens/
+env_vid
